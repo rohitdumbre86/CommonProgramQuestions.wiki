@@ -1,11 +1,6 @@
-Welcome to the CommonProgramQuestions wiki!
+# Stack
 
-
-# Data Structures
-
-## Stack
-
-### Implementation
+## Implementation
 
 * Create an array.
 * Initialize a TOS(Top of stack) variable to be -1
@@ -19,5 +14,5 @@ Welcome to the CommonProgramQuestions wiki!
 *  Save the value from array and Post-decrement TOS.
 
 
-### Implement Queue using Stack
+## Implement Queue using Stack
 
