@@ -3,7 +3,8 @@
 Changing the data types can increase and decrease the memory bytes occupied. If the memory is decreasing it would require 
 explicit casting.
 
-### Increasing memory 
+Shown below the memory is increasing left to right.
+
 **byte –> short –> int –> long –> float –> double**
 
 double to any type would require fasting
