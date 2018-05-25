@@ -2,17 +2,36 @@
 
 ## Implementation
 
-* Create an array.
-* Initialize a TOS(Top of stack) variable to be -1
+    * Create an array.
+    * Initialize a TOS(Top of stack) variable to be -1
+    
+    * Push to a stack operation.
+     * Check if TOS is not equal to length of array -1.
+     * Pre-increment TOS and save the value to array.
+    
+    *  Pop to a stack operation
+     * Check if TOS is not -1.
+     * Save the value from array and Post-decrement TOS.
 
-* Push to a stack operation.
- *  Check if TOS is not equal to length of array -1.
- *  Pre-increment TOS and save the value to array.
-
-*  Pop to a stack operation
-*  Check if TOS is not -1.
-*  Save the value from array and Post-decrement TOS.
 
 
 ## Implement Queue using Stack
 
+Queue can be implemented using two stacks. You can either make enQueue costly or DeQueuing costly.
+Making De-Queueing costly is effective coz making enQueuing costly because of empty the stack twice.
+
+See generic algorithm 
+
+    enQueue(q,  x)
+      1) Push x to stack1 (assuming size of stacks is unlimited).
+    
+    deQueue(q)
+      1) If both stacks are empty then error.
+      2) If stack2 is empty
+           While stack1 is not empty, push everything from stack1 to stack2.
+      3) Pop the element from stack2 and return it.
+
+
+## Popular Programming Questions solved using stacks.
+
+* Remove K Digits (Leetcode question)
