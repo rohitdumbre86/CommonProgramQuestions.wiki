@@ -1,6 +1,6 @@
 # Stack
 
-## Implementation
+## Array Implementation
 
     * Create an array.
     * Initialize a TOS(Top of stack) variable to be -1
@@ -13,7 +13,12 @@
      * Check if TOS is not -1.
      * Save the value from array and Post-decrement TOS.
 
+## Implement Stack using Queue
 
+
+# Queue
+
+## Array Implementation
 
 ## Implement Queue using Stack
 
