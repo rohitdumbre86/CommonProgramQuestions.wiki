@@ -15,6 +15,19 @@
 
 ## Implement Stack using Queue
 
+    Create a stack class with an inline variable.
+      Queue<T> queue = new LinkedList<>();
+      
+    push(T value)
+     add element to queue.
+     while size > 1 
+       deQueue from queue and enQueue to same queue.
+     
+    T pop()
+     queue.remove()
+     
+    T top()
+     queue.peek()
 
 # Queue
 
