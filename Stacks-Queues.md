@@ -20,6 +20,12 @@
 
 ## Array Implementation
 
+The array implementation is messy so we shall using linked list implementation.
+
+## Linked List Implementation
+
+    Create a queue class and an internal class called Node.
+
 ## Implement Queue using Stack
 
 Queue can be implemented using two stacks. You can either make enQueue costly or DeQueuing costly.
