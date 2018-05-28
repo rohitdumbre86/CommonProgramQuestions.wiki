@@ -24,7 +24,33 @@ The array implementation is messy so we shall using linked list implementation.
 
 ## Linked List Implementation
 
-    Create a queue class and an internal class called Node.
+    create a class Queue and an internal class called Node
+    create two instance variables first and last.
+    class Node {
+      T ele;
+      Node next;
+     
+    }
+    
+    enQueue 
+       Node current = last;
+       last =  new Node(val);
+    		 
+       if(++total == 0) first = last;
+       else current.next = last;
+       
+    deQueue
+       if(total < 0) {
+    	throw new Exception(" The Queue is not empty");
+    	}
+    	  
+       T ele = (T) first.value;
+       first = first.next;
+    		 
+        --total;
+    	  
+       return (T) ele;
+
 
 ## Implement Queue using Stack
 
