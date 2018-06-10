@@ -45,6 +45,9 @@ Code : https://docs.oracle.com/javase/8/docs/api/java/util/function/Predicate.ht
 	
 # Sort  Map by values 
 
+    List<Entry<Character, Integer>> sorted = sortByValue.entrySet().stream()
+				 
+    .sorted(Map.Entry.comparingByValue(Comparator.reverseOrder())).collect(Collectors.toList());
 
 
 
