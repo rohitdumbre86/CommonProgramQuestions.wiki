@@ -1,5 +1,6 @@
 # Heap
 
+# Youtube URL : https://www.youtube.com/watch?v=t0Cq6tVNRBA
 Heaps can be used for multiple reasons such as maintaining priority, sorting, heirarchy. There are two types of heap max and min. We would use a min heap. The minimum heap value is at the root. 
 
 Heaps can be represented as arrays simple arrays.
