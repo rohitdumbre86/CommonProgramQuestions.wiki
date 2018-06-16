@@ -42,3 +42,24 @@ binSearchIterative (A, key)
       high = mid - 1;
 ```	 
      
+### Print all the triplets that add to sum.
+
+```
+    Sort the array.
+    for i = 0 -> n-1
+      low = i+1
+      high = n-1
+      x = array[i]
+      while low < high
+        int value = x + array[low] + array[high]
+        if value == 0
+             print x,array[low],array[high]
+             low++;
+             high--;
+        else if value > 0
+             high--;
+        else 
+             low++
+```
+               
+     
