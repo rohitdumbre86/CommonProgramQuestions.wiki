@@ -62,7 +62,7 @@ binSearchIterative (A, key)
              low++
 ```
 
-h4. Finding a pythagorean  triplet in a sum
+### Finding a pythagorean  triplet in a sum
 
     We can solve this in O(n2) time by sorting the array first.
     
