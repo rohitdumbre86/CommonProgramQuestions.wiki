@@ -112,3 +112,10 @@ Let us see an example. Let us assume that both stacks are initially empty and 18
 Space Optimized Version
 
 The above approach can be optimized. We can limit the number of elements in auxiliary stack. We can push only when the incoming element of main stack is smaller than or equal to top of auxiliary stack. Similarly during pop, if the pop off element equal to top of auxiliary stack, remove the top element of auxiliary stack. Following is modified implementation of push() and pop().
+
+#### Reversing a list
+
+    Algorithm: reverse(head, k)
+     * Reverse the first sub-list of size k. While reversing keep track of the next node and previous node. Let the pointer to the next node be next and pointer to the previous node be prev. See this post for reversing a linked list.
+     * head->next = reverse(next, k) /* Recursively call for rest of the list and link the two sub-lists */
+     * return prev /* prev becomes the new head of the list (see the diagrams of iterative method of this post) */
