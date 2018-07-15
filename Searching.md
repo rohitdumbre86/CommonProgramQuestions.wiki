@@ -61,5 +61,18 @@ binSearchIterative (A, key)
         else 
              low++
 ```
-               
+
+h4. Finding a pythagorean  triplet in a sum
+
+    We can solve this in O(n2) time by sorting the array first.
+    
+    1) Do square of every element in input array. This step takes O(n) time.
+    
+    2) Sort the squared array in increasing order. This step takes O(nLogn) time.
+    
+    3) To find a triplet (a, b, c) such that a = b + c, do following.
+    
+    Fix ‘a’ as last element of sorted array.
+    Now search for pair (b, c) in subarray between first element and ‘a’. A pair (b, c) with given sum can be found in O(n) time using meet in middle algorithm discussed in method 1 of this post.
+    If no pair found for current ‘a’, then move ‘a’ one position back and repeat step 3.2.               
      
