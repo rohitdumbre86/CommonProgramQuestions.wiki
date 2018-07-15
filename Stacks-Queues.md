@@ -87,7 +87,7 @@ See generic algorithm
 * Remove K Digits (Leetcode question)
 
 ### A special stack 
-Code a special stack with push, pop, getMin, isFull with O(1) time complexity
+#### Code a special stack with push, pop, getMin, isFull with O(1) time complexity
 
 Solution: Use two stacks: one to store actual stack elements and other as an auxiliary stack to store minimum values. The idea is to do push() and pop() operations in such a way that the top of auxiliary stack is always the minimum. Let us see how push() and pop() operations work.
 
@@ -109,4 +109,6 @@ int getMin() // returns the minimum element from Special Stack
 We can see that all above operations are O(1).
 Let us see an example. Let us assume that both stacks are initially empty and 18, 19, 29, 15 and 16 are inserted to the SpecialStack.
 
-When we insert 18, both stacks ch
+Space Optimized Version
+
+The above approach can be optimized. We can limit the number of elements in auxiliary stack. We can push only when the incoming element of main stack is smaller than or equal to top of auxiliary stack. Similarly during pop, if the pop off element equal to top of auxiliary stack, remove the top element of auxiliary stack. Following is modified implementation of push() and pop().
